@@ -1,0 +1,7 @@
+2026-12-16 09:00:10 SERVER01 sshd: Successful login for user rakshaa from 10.0.0.20
+2026-12-16 09:15:12 SERVER01 sshd: Failed login for user admin from 192.0.2.25
+2026-12-16 09:15:18 SERVER01 sshd: Failed login for user admin from 192.0.2.25
+2026-12-16 09:15:24 SERVER01 sshd: Failed login for user admin from 192.0.2.25
+2026-12-16 09:16:02 SERVER01 sshd: Successful login for user admin from 192.0.2.25
+2026-12-16 09:17:10 SERVER01 sudo: admin executed command /usr/bin/id
+2026-12-16 09:18:25 SERVER01 sshd: Successful login for user rakshaa from 10.0.0.20
